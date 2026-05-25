@@ -1,0 +1,91 @@
+body {
+	background-color: violet
+}
+.menu {
+	display: flex; /* ставить в рядок */
+	list-style: none;
+	pading: 0;
+	margin: 0;
+}
+.menu-btn {
+	display: block;
+	color: gold;
+	font-size: 24px;
+	padding-right: 30px;
+	text-decoration: none
+}
+
+.menu-btn:hover {
+	color: red;
+	transform: scale(1.2);
+}
+.header {
+	display: flex;
+	align-items: center;
+}
+
+.logo {
+	margin-right: 100px;
+}
+.active {
+	color:blue;
+	}
+/* головна */
+.start {
+float: right;}
+
+.main {
+	width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 100px;
+}
+.title{
+	color:red;
+	font-size:67px;
+	font-family: verdana;
+}
+
+.slat {
+	color:ivory;
+	font-size:35px;
+	font-family:comic sans MS;
+}
+.bth{
+wight: 140px;
+height: 60px;
+font-family: verdana;
+font-size: 18px;
+border-radius: 6px;
+background-color: cyan;
+border: 4px double ivory;
+}
+
+.bth a {
+	text-decoration:none;
+	color: maroon;
+}
+.bth:hover {
+	border: 4px double white;
+	background-color: tan;
+}
+.tovars {
+text-align: center;
+}
+.spysok {
+	list-style: none;
+}
+.robot{
+	transition: all 0.5s;
+}
+.robot:hover {
+	transform: rotate(6666666666666664turn);
+}
+.name {
+	border:  10px double red;
+}
+	table {
+		border: 100px dotted green;
+
+
+
